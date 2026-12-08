@@ -4,7 +4,10 @@ CHANGELOG
 6.2.0-11 (unreleased)
 ---------------------
 
-- Nothing changed yet.
+- plone.observability
+
+    - Misc improvements
+      [remdub]
 
 
 6.2.0-10 (2026-11-26)
