@@ -11,6 +11,9 @@ CHANGELOG
   longer requires ``ofs``
   [remdub]
 
+- collective.upgrade 3.0.0, no longer checked out from the ``plone61`` branch
+  [remdub]
+
 
 6.2.0-10 (2026-11-26)
 ---------------------
