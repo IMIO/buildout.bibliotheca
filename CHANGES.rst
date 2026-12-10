@@ -1,7 +1,7 @@
 CHANGELOG
 =========
 
-6.2.0-11 (unreleased)
+6.2.0-11 (2026-12-10)
 ---------------------
 
 - plone.observability 2.0.1, no longer checked out from a fork: the root request span is
