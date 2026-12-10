@@ -84,9 +84,12 @@ Metrics that a collector derives from spans (``traces_spanmetrics_*``) only
 count the sampled requests, so multiply them by 10. The exact request counts
 are in the ``@@metrics`` Prometheus endpoint.
 
-The root span of a request is named after the HTTP method alone (``GET``),
-and the path is in its ``url.path`` / ``http.target`` attribute. A path in
-the span name gave the collector's spanmetrics connector one series per URL.
+The root span of a request is named after its method and the published view
+(``GET @@search``); a request that ends before traversal, such as a 404, keeps
+the method alone (``GET``). Subrequest spans are named after their view
+(``subrequest @@plone.app.standardtiles.html``). The path is in the
+``url.path`` / ``http.target`` attribute: a path in the span name gave the
+collector's spanmetrics connector one series per URL.
 
 docker-compose runs a Jaeger collector with these variables set: browse
 http://localhost:16686 to see the traces. To trace the dev instance too::

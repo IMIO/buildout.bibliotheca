@@ -4,10 +4,12 @@ CHANGELOG
 6.2.0-11 (unreleased)
 ---------------------
 
-- plone.observability
-
-    - Misc improvements
-      [remdub]
+- plone.observability 2.0.1, no longer checked out from a fork: the root request span is
+  named ``{method} {route}`` (``GET @@search``), subrequest spans after their view, and
+  request metrics count logged-in requests as ``auth="authenticated"``. Drop the ``ofs``,
+  ``argparse`` and ``boto`` pins and the ``sys.path`` workaround: plone.observability no
+  longer requires ``ofs``
+  [remdub]
 
 
 6.2.0-10 (2026-11-26)
