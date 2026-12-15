@@ -1,7 +1,7 @@
 CHANGELOG
 =========
 
-6.2.0-12 (unreleased)
+6.2.0-12 (2026-12-15)
 ---------------------
 
 - Plone 6.2.4: security fixes of Plone Security Hotfix 20261215 (CMFPlone, CMFEditions,
