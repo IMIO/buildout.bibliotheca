@@ -4,7 +4,12 @@ CHANGELOG
 6.2.0-12 (unreleased)
 ---------------------
 
-- Nothing changed yet.
+- Plone 6.2.4: security fixes of Plone Security Hotfix 20261215 (CMFPlone, CMFEditions,
+  CMFDiffTool, plone.app.standardtiles, plone.tiles, plone.app.portlets, plone.app.event,
+  plone.protect, AccessControl). Docker image on plone-base 6.2.4 and zc.buildout 6.1.0.
+  Drop the plone.app.querystring 3.1.2 pin: Plone 6.2.4 pins 3.1.3, which includes the
+  fix of https://github.com/plone/plone.app.querystring/issues/217
+  [thomlamb]
 
 
 6.2.0-11 (2026-12-10)
