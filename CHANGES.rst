@@ -1,7 +1,7 @@
 CHANGELOG
 =========
 
-6.2.0-13 (unreleased)
+6.2.0-13 (2026-12-21)
 ---------------------
 
 - WEB-4554 : plone.observability 2.1.0, no longer checked out from a fork: a ``gc.pause``
