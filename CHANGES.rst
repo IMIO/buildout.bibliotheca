@@ -4,7 +4,20 @@ CHANGELOG
 6.2.0-14 (unreleased)
 ---------------------
 
-- Nothing changed yet.
+- pas.plugins.kimug 2.0.1
+
+  - WEB-4557 : Import the members of every group listed in ``allowed_groups`` with
+    ``@@keycloak_users``, not only the first one found in Keycloak
+  - WEB-4556 : Fix the settings check of the control panel when the Keycloak client has a
+    relative redirect URI
+  - Close the ZODB connection opened at startup to set the OIDC settings
+    [remdub]
+
+- pas.plugins.oidc 2.1.1, required by pas.plugins.kimug 2: back to the upstream release, which
+  includes the changes of our ``2.0.0+imio2`` build. The query string is kept when an
+  unauthorized request is redirected to login. ``@@oidc-controlpanel`` now answers 404, as
+  pas.plugins.kimug does not install the browser layer it requires: use ``@@kimug-controlpanel``
+  [remdub]
 
 
 6.2.0-13 (2026-12-21)
